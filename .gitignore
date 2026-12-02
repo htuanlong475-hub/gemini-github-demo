@@ -1,0 +1,35 @@
+# 环境变量与密钥（绝不上传）
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*token*
+*cookie*
+
+# 依赖包与虚拟环境
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# 构建产物与缓存
+dist/
+build/
+out/
+.cache/
+*.log
+*.tmp
+
+# 压缩包与大体积二进制资源
+*.zip
+*.rar
+*.7z
+*.exe
+*.msi
+
+# 系统垃圾文件
+.DS_Store
+Thumbs.db
+desktop.ini
